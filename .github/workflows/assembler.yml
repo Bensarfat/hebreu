@@ -15,6 +15,7 @@ on:
     paths:
       - donnees.js
       - passe-futur.html
+      - icone.js
   workflow_dispatch:
 
 concurrency:
@@ -46,6 +47,9 @@ jobs:
 
       - name: Assembler
         run: node maayane/source/exercices/assemble.js --donnees donnees.js --passe-futur passe-futur.html --sortie /tmp/index.html
+
+      - name: Ajouter l'icône du téléphone
+        run: node icone.js /tmp/index.html
 
       - name: Comparer avec la version en ligne
         id: check

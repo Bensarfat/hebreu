@@ -25,6 +25,7 @@ Statuts : **intégré** · **ancien** (antérieur au 17/11/2026, considéré com
 | שיעור 6 BS.pdf | id:U7ql6pRaZ3cAAAAAAAu53Q | 2026-11-17 | intégré (17/11) — **remplacé dans Dropbox le 22/11** (13 Mo) : à comparer au prochain « scanne » | Grammaire › Les trois degrés de comparaison ; Exercices corrigés › Leçon 6 ; mots dans Adjectifs, Bases & pronoms, Divers |
 | Cours 7 BS.pdf | id:U7ql6pRaZ3cAAAAAAAvE1w | 2026-12-01 | intégré (01/12) | Vocabulaire › Verbes Pi'el, Noms d'action du pi'el ; Grammaire › Binyan Pi'el, liste des verbes ; Exercices corrigés › Pi'el (1 à 11) |
 | שיעור 8 BS.pdf | id:U7ql6pRaZ3cAAAAAAAvI7w | 2026-12-06 | intégré (06/12) | Grammaire › Pa'al : verbes פ״י ; Malgré / bien que ; Exercices corrigés › Leçon 8 (texte « עד קצה הזריחה » + exercices 1 à 10) ; mots dans Divers, Verbes (infinitif), Bases & pronoms, Santé, Religion & société |
+| Cours 10 BS.pdf | id:U7ql6pRaZ3cAAAAAAAvLHQ | 2026-12-13 | intégré (13/12) | Grammaire › Pa'al : פ״י et פ״נ — résumé et comparaison ; Le verbe לָתֵת ; Déclinaison de la préposition מ (complément leçon 10) ; Exercices corrigés › Leçon 10 (1 à 4, 5 à 11) ; Vocabulaire › Noms d'action du pa'al (פ״י / פ״נ) ; mots dans Verbes (infinitif), Religion & société, Transports, Divers ; 7 conjugaisons pour le quiz |
 | WhatsApp Image 2026-10-11 at 20.50.30.jpeg | id:U7ql6pRaZ3cAAAAAAAr99Q | 2026-10-31 | ancien | — |
 | Cours Passés/ (Cours 1 à 52, Lexique, סלנג, Devoirs, 100 questions…) | — | ≤ 2026-10-18 | ancien | — |
 | Gemini/, NotebookLM/ | — | ≤ 2026-05-11 | ancien | — |
